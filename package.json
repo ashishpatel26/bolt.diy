@@ -67,6 +67,7 @@
     "@remix-run/cloudflare": "^2.15.0",
     "@remix-run/cloudflare-pages": "^2.15.0",
     "@remix-run/react": "^2.15.0",
+    "@remix-run/node": "^2.8.1",
     "@uiw/codemirror-theme-vscode": "^4.23.6",
     "@unocss/reset": "^0.61.9",
     "@webcontainer/api": "1.3.0-internal.10",
@@ -128,8 +129,7 @@
     "vite-tsconfig-paths": "^4.3.2",
     "vitest": "^2.1.7",
     "wrangler": "^3.91.0",
-    "zod": "^3.23.8",
-    "@remix-run/node"
+    "zod": "^3.23.8"
   },
   "resolutions": {
     "@typescript-eslint/utils": "^8.0.0-alpha.30"
